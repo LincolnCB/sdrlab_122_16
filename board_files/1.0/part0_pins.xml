@@ -79,6 +79,6 @@
     <pin index="67" name="adc_clk_o[1]" iostandard="LVCMOS18" loc="P20"/>
     <pin index="67" name="adc_cdcs_o" iostandard="LVCMOS18" loc="V18"/>
 
-    
+
   </pins>
 </part_info>

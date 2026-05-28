@@ -33,7 +33,7 @@
         <user_parameter name="CONFIG.PCW_SPI1_PERIPHERAL_ENABLE" value="1"/>
         <user_parameter name="CONFIG.PCW_SPI1_SPI1_IO" value="MIO 10 .. 15"/>
         <user_parameter name="CONFIG.PCW_TTC0_PERIPHERAL_ENABLE" value="1"/>
-        
+
         <user_parameter name="CONFIG.PCW_PRESET_BANK0_VOLTAGE" value="LVCMOS 3.3V"/>
         <user_parameter name="CONFIG.PCW_PRESET_BANK1_VOLTAGE" value="LVCMOS 2.5V"/>
         <!-- --> <user_parameter name="CONFIG.PCW_MIO_0_PULLUP" value="disabled"/>
